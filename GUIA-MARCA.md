@@ -31,7 +31,6 @@ Cercano, de tú, de madre a madre. Frases cortas. Emojis con moderación (🎄 �
 - En los textos no se nombra "PLA" ni "plástico" (ver estrategia/03-diseno.md).
 
 ## Pendiente de confirmar
-- Precio y formato de entrega del kit de Reyes (PDF por email/DM?).
 - Branding completo (logo, colores, tipografía).
 
 ## Kit de Reyes imprimible (fotos en productos/kit-reyes/)
@@ -47,4 +46,4 @@ Ojo de marca: el kit es colorido y el cascanueces es neutro; el branding tiene q
 ## Decisiones de venta (16/12/2026)
 - El cascanueces y el kit de Reyes se venden **por separado**. Nada de packs juntos.
 - Captación (curso Vender o desaparecer): **actividades gratis para niños** a cambio del contacto ("comenta REYES y te la mando"). La primera, la cuenta atrás para Reyes. A quien la pida se le ofrece después el kit completo.
-- No competir por precio con los kits de Etsy (~2 €). Precio del kit pendiente de decidir (propuesta: 4,90 €).
+- No competir por precio con los kits de Etsy (~2 €). Kit de Reyes completo: **4,90 €**. La lámina gratis y el kit se entregan **por email** (así se guarda el contacto).
