@@ -43,3 +43,8 @@ Seis láminas con estilo acuarela y borde de correo aéreo (rojo y azul):
 5. "Cuenta atrás para Reyes" (colorear una estrella cada día hasta el 6 de enero).
 6. "Sellos de Oriente" (sellos recortables y matasellos "Correo Real Oriente").
 Ojo de marca: el kit es colorido y el cascanueces es neutro; el branding tiene que unir las dos estéticas.
+
+## Decisiones de venta (16/12/2026)
+- El cascanueces y el kit de Reyes se venden **por separado**. Nada de packs juntos.
+- Captación (curso Vender o desaparecer): **actividades gratis para niños** a cambio del contacto ("comenta REYES y te la mando"). La primera, la cuenta atrás para Reyes. A quien la pida se le ofrece después el kit completo.
+- No competir por precio con los kits de Etsy (~2 €). Precio del kit pendiente de decidir (propuesta: 4,90 €).
