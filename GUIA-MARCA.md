@@ -24,6 +24,7 @@ Cercano, de tú, de madre a madre. Frases cortas. Emojis con moderación (🎄 �
 - Cascanueces: unos 20 cm de alto ("un palmo"), PLA, se vende como **decoración, no juguete**.
 - Precio: **12 €**. Se puede poner en la publicación.
 - Personalizable: **el color que se quiera**.
+- Reno estriado (misma colección, color chocolate en la foto): **5 €**, con licencia comercial. Se enseña como ejemplo de color y también se vende.
 - Venta: por **DM** (se plantea Etsy más adelante).
 - Envíos: GLS en península; islas con Correos (más caro). Para Reyes, pedido como máximo el **22/12**.
 - Diseño: de MakerWorld, con **licencia comercial adquirida** por Noemi (16/12/2026). Se puede vender. Aun así no decir "diseñado por nosotras": sí "impreso en nuestro taller".
