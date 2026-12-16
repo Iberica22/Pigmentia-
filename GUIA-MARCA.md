@@ -20,6 +20,17 @@ Madre con hijos pequeños que quiere que la casa y las fiestas se vean bonitas s
 ## Tono
 Cercano, de tú, de madre a madre. Frases cortas. Emojis con moderación (🎄 ✨ 🤍 👉).
 
+## Datos confirmados por Noemi (16/12/2026)
+- Cascanueces: unos 20 cm de alto ("un palmo"), PLA, se vende como **decoración, no juguete**.
+- Precio: **12 €**. Se puede poner en la publicación.
+- Personalizable: **el color que se quiera**.
+- Venta: por **DM** (se plantea Etsy más adelante).
+- Envíos: GLS en península; islas con Correos (más caro). Para Reyes, pedido como máximo el **22/12**.
+- Diseño: viene de MakerWorld. Pendiente de comprobar si la licencia permite vender; si no, hacer un diseño propio distinto.
+- Branding: todavía no hay. Logo = foto de perfil de Instagram.
+- En los textos no se nombra "PLA" ni "plástico" (ver estrategia/03-diseno.md).
+
 ## Pendiente de confirmar
-- Medida real, precios y plazos de envío.
-- Colores y tipografía de marca.
+- Licencia del diseño del cascanueces.
+- Contenido y precio del kit de Reyes.
+- Branding completo (logo, colores, tipografía).
