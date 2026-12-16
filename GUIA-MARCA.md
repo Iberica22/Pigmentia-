@@ -26,11 +26,20 @@ Cercano, de tú, de madre a madre. Frases cortas. Emojis con moderación (🎄 �
 - Personalizable: **el color que se quiera**.
 - Venta: por **DM** (se plantea Etsy más adelante).
 - Envíos: GLS en península; islas con Correos (más caro). Para Reyes, pedido como máximo el **22/12**.
-- Diseño: viene de MakerWorld. Pendiente de comprobar si la licencia permite vender; si no, hacer un diseño propio distinto.
+- Diseño: de MakerWorld, con **licencia comercial adquirida** por Noemi (16/12/2026). Se puede vender. Aun así no decir "diseñado por nosotras": sí "impreso en nuestro taller".
 - Branding: todavía no hay. Logo = foto de perfil de Instagram.
 - En los textos no se nombra "PLA" ni "plástico" (ver estrategia/03-diseno.md).
 
 ## Pendiente de confirmar
-- Licencia del diseño del cascanueces.
-- Contenido y precio del kit de Reyes.
+- Precio y formato de entrega del kit de Reyes (PDF por email/DM?).
 - Branding completo (logo, colores, tipografía).
+
+## Kit de Reyes imprimible (fotos en productos/kit-reyes/)
+Seis láminas con estilo acuarela y borde de correo aéreo (rojo y azul):
+1. Carta "Queridos Reyes Magos" (nombre, edad, algo bonito que hice, este año os pido, dibujo).
+2. Postal "Desde Oriente" (respuesta de los Reyes).
+3. Mantel "Para los Reyes Magos y sus camellos" (agua, dulces, paja, firma).
+4. "Diploma Real: ¡Te has portado muy bien!".
+5. "Cuenta atrás para Reyes" (colorear una estrella cada día hasta el 6 de enero).
+6. "Sellos de Oriente" (sellos recortables y matasellos "Correo Real Oriente").
+Ojo de marca: el kit es colorido y el cascanueces es neutro; el branding tiene que unir las dos estéticas.
