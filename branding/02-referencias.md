@@ -1,0 +1,21 @@
+# Rebranding: cuentas de referencia para que Noemi elija (17/12/2026)
+
+Marcas muy seguidas y con estética cuidada. De ellas se coge la idea, nunca la estética (DIRECTOR-CREATIVO.md).
+No se pudieron comprobar las cifras de seguidores: Instagram no enseña los perfiles sin iniciar sesión.
+
+1. @maileg: Dinamarca. Ratoncitos y adornos de Navidad de tela, con aire de cuento.
+2. @grapat: España. Juguetes de madera natural con color suave.
+3. @liewood_official: Dinamarca. Neutros, formas redondas y colores empolvados.
+4. @kongesslojd: Dinamarca. Romántico y vintage: lazos, flores y estampados finos.
+5. @nobodinoz: Barcelona. Decoración infantil en tela con tonos tierra.
+6. @merimeri: decoración de fiestas y Navidad en papel, alegre pero cuidada.
+7. @lorenacanals: España. Alfombras infantiles lavables, artesanal y natural.
+8. @tutete: España. Productos infantiles con estampados propios.
+9. @jellycat: peluches. Tono divertido, cada producto tiene «personalidad».
+
+## Lo que ya dicen las fotos reales de las bolas
+Madera natural, lazo burdeos de lunares, cordón dorado, papel de flores vintage y sobre transparente. Ahí ya hay una identidad que no habría que inventar: madera, burdeos y dorado, con un aire tierno y clásico.
+
+## Logo actual (branding/material/logo-actual.jpg)
+Parece hecho con IA: gota de pintura con cara, pincelada azul, letra coral escrita a mano y el lema «Donde las ideas cobran vida».
+Problemas: demasiados elementos y colores; en pequeño (foto de perfil, grabado láser) no se lee; habla de pintura, no de madera ni de nombres; el lema es genérico.
