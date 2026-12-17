@@ -30,6 +30,8 @@ Cercano, de tú, de madre a madre. Frases cortas. Emojis con moderación (🎄 �
 - Diseño: de MakerWorld, con **licencia comercial adquirida** por Noemi (16/12/2026). Se puede vender. Aun así no decir "diseñado por nosotras": sí "impreso en nuestro taller".
 - Branding: todavía no hay. Logo = foto de perfil de Instagram.
 - En los textos no se nombra "PLA" ni "plástico" (ver estrategia/03-diseno.md).
+- Confirmado el 17/12/2026: la base es firme y **se sostiene bien** (se puede decir «no se vuelca»). Hay **muchos colores** de filamento: se pueden ofrecer arena, chocolate, salvia, crudo y otros. Se pueden **enseñar los soportes** de impresión («le crecen como ramas de árbol»).
+- Contenido pendiente de grabar: **vídeo quitando los soportes** al cascanueces (Noemi lo tiene guardado para eso).
 
 ## Pendiente de confirmar
 - Branding completo (logo, colores, tipografía).

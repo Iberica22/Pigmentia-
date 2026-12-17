@@ -1,5 +1,7 @@
 # Carrusel del cascanueces (diciembre 2026), versión 2
 
+**Estado: lista para publicar** (Noemi confirmó los datos el 17/12/2026).
+
 Versión buena: `carrusel/1-portada.jpg` a `carrusel/6-dm.jpg` (1080×1350, súbelas en ese orden).
 La versión 1 quedaba sosa y está en `carrusel-v1-descartado/`.
 
