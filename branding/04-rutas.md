@@ -23,3 +23,17 @@ Un pajarito redondo como una bolita que lleva en el pico una cinta con el nombre
 
 De la ruta 1 se queda el gesto de asomar en algunas piezas. De la ruta 2, que se adapte a cada fiesta, pero solo cambiando el texto de la cinta.
 Idea de @hilo.creations que se puede sumar: que las letras del nombre tengan algún detalle de personaje, y un sistema de iconos de Pipa para las historias destacadas.
+
+## Revisión con @hilo.creations (17/12/2026)
+- **Son competencia directa:** también venden bolas de Navidad (con foto), plantillas de Reyes en madera láser y tablas de Papá Noel. Pigmentia no puede parecérseles: nada de fondo amarillo ni de letras blancas gorditas.
+- **Ruta 2:** se cambia la mostaza por un melocotón suave, #F2B9A0, porque se parecía a su amarillo.
+- **Ruta 3, letras con personaje:** Pipa hace de punto de la «i» y su cinta subraya la palabra. Hilo pone patitas a la última letra; esto no se le parece.
+- **Iconos de las historias destacadas (ruta 3):** trazo blanco sobre un círculo de color liso.
+  - Bolas con nombre: fondo burdeos.
+  - 3D: renito, fondo madera.
+  - Imprimibles: sobre de correo aéreo, fondo azul.
+  - Pedidos: Pipa con la cinta, fondo rosa.
+  - Opiniones: corazón en un nido, fondo chocolate.
+  - El taller: rayito de láser, fondo madera.
+- **Fotos:** el nombre grabado en primer plano y una mano sujetando la pieza. En Navidad, el lazo burdeos de lunares y el papel floral propios, no los cuadros escoceses (son de Hilo).
+- **Opcional:** grabar los nombres con la letra manuscrita de la marca, si no le cuesta más tiempo de láser.
