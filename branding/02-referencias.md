@@ -24,7 +24,7 @@ Problemas: demasiados elementos y colores; en pequeño (foto de perfil, grabado 
 - @mimikidsdecor: le gusta.
 - «Hilo creations»: le gusta (falta el usuario exacto de Instagram).
 Pendiente: capturas de las dos cuentas y qué le gusta de cada una (colores, letra, fotos, tono). Instagram no deja ver los perfiles desde aquí.
-- @tutete: le encanta.
+- @tutete: le encanta. Le gustan los colores y los dibujos.
 - @jellycat: le gusta.
 - @nobodinoz: no le gusta.
 - Las demás de la lista: los usuarios que se dieron no eran correctos (no existen o son cuentas privadas de personas). Error nuestro: no se comprobaron.
