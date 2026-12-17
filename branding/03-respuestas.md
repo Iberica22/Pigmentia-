@@ -6,3 +6,7 @@
 - **Etsy:** «**CozyPaperNest by Pigmentia**». Etsy mantiene su nombre y firma como parte de Pigmentia.
 - **Referencias:** le encanta @tutete, por los colores y los dibujos. También le gustan @jellycat, @mimikidsdecor e Hilo Creations. No le gusta @nobodinoz. Ver 02-referencias.md.
 - **Logo actual:** no le convence (branding/material/logo-actual.jpg).
+- **Objetivo 2027:** un pequeño extra (poco tiempo).
+- **Líneas:** que crezcan por igual (madera con nombre, 3D e imprimibles); que el equipo recomiende el reparto según su tiempo.
+- **Temporada:** todo el año (nacimientos, cumpleaños, comuniones, profes, habitación infantil…).
+- **Personalidad:** tierna y divertida.
