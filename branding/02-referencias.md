@@ -19,3 +19,8 @@ Madera natural, lazo burdeos de lunares, cordón dorado, papel de flores vintage
 ## Logo actual (branding/material/logo-actual.jpg)
 Parece hecho con IA: gota de pintura con cara, pincelada azul, letra coral escrita a mano y el lema «Donde las ideas cobran vida».
 Problemas: demasiados elementos y colores; en pequeño (foto de perfil, grabado láser) no se lee; habla de pintura, no de madera ni de nombres; el lema es genérico.
+
+## Elegidas por Noemi (17/12/2026)
+- @mimikidsdecor: le gusta.
+- «Hilo creations»: le gusta (falta el usuario exacto de Instagram).
+Pendiente: capturas de las dos cuentas y qué le gusta de cada una (colores, letra, fotos, tono). Instagram no deja ver los perfiles desde aquí.
