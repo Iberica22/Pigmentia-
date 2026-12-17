@@ -3,6 +3,7 @@
 Marca de @pigmentia.color: «Para madres que quieren detalles bonitos sin complicarse. Madera, 3D e imprimibles para peques». Dueña: Noemi. Todo en español de España.
 
 Antes de crear contenido o textos de venta, lee:
+- `DIRECTOR-CREATIVO.md`: cómo trabajar como director creativo (tres rutas, recomendar una, Noemi aprueba antes de producir) y la marca real. **Manda sobre lo demás.**
 - `GUIA-MARCA.md`: cliente ideal, estilo visual y tono.
 - `VENDER-O-DESAPARECER.md`: curso de ventas de BIG school aplicado a Pigmentia (lead magnets imprimibles, palabras de las madres, precio visible, seguimiento sin perseguir).
 - `estrategia/`: estudio de nicho, competencia y propuesta de diseño.
