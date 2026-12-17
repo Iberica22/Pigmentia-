@@ -42,7 +42,7 @@ Seis láminas con estilo acuarela y borde de correo aéreo (rojo y azul):
 2. Postal "Desde Oriente" (respuesta de los Reyes).
 3. Mantel "Para los Reyes Magos y sus camellos" (agua, dulces, paja, firma).
 4. "Diploma Real: ¡Te has portado muy bien!".
-5. "Cuenta atrás para Reyes" (colorear una estrella cada día hasta el 6 de enero).
+5. "Cuenta atrás para Reyes": 11 estrellas, se colorea una al día del 26 de diciembre al 5 de enero (el 6 llegan los Reyes).
 6. "Sellos de Oriente" (sellos recortables y matasellos "Correo Real Oriente").
 Ojo de marca: el kit es colorido y el cascanueces es neutro; el branding tiene que unir las dos estéticas.
 
