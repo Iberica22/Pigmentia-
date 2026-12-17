@@ -28,3 +28,9 @@ Pendiente: capturas de las dos cuentas y qué le gusta de cada una (colores, let
 - @jellycat: le gusta.
 - @nobodinoz: no le gusta.
 - Las demás de la lista: los usuarios que se dieron no eran correctos (no existen o son cuentas privadas de personas). Error nuestro: no se comprobaron.
+
+## @mimikidsdecor (capturas en material/referencias/)
+11,2 mil seguidores. Regalos personalizados para bebé, familia y eventos; pedidos por web o DM. Hacen piezas personalizadas: rutinas, letras, lapiceros «Gracias, seño», plantillas de huellas de Papá Noel, puertas de duende.
+- **Logo:** arcoíris pastel (salvia, rosa y arena) con «mimi» escrito a mano y «KIDS DECOR» en mayúsculas espaciadas. Es tierno pero genérico, y las destacadas son todas el mismo logo, así que no ayudan a moverse por el perfil.
+- **Lo que funciona y se puede coger (la idea):** tarjetas de texto sobre la foto (etiqueta en mayúsculas pequeñas, título en serif y «Guárdalo para Navidad»); guías de regalo por persona («Regalos para los abuelos que les harán llorar», «¿Aún sin regalo para la profe?», «Regalos para peques que no son un juguete más»); historia propia («Por qué decidí crear estas rutinas»); unboxing; reacción de quien recibe el regalo; pregunta para comentar («¿cuál pondrías en tu árbol?»).
+- **Colores:** pastel apagado (salvia, rosa, arena) y rojo en Navidad. Confirma la paleta suave de la ruta 3.
