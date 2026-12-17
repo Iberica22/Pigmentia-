@@ -10,3 +10,6 @@
 - **Líneas:** que crezcan por igual (madera con nombre, 3D e imprimibles); que el equipo recomiende el reparto según su tiempo.
 - **Temporada:** todo el año (nacimientos, cumpleaños, comuniones, profes, habitación infantil…).
 - **Personalidad:** tierna y divertida.
+- **Ruta aprobada (17/12/2026):** la 3, el pajarito redondo con la cinta del nombre en el pico («De mi taller a tu nido»).
+- **Nombre del personaje:** **Tila** (no le gusta «Pipa»).
+- **Bola del reno que asoma:** el diseño es **de Noemi**. Se puede usar y hacer guiños a él.
