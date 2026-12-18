@@ -13,3 +13,5 @@ Reglas:
 - Las imágenes generadas con IA deben respetar la escala y el color reales del producto. Incluye siempre alguna foto real.
 - No digas «diseñado por nosotras» hasta aclarar el origen y la licencia de cada diseño.
 - Ibérica Seguridad es otra marca y tiene otro repositorio: no se mezclan.
+
+Skills de marketing de coreyhaines31/marketingskills en `.claude/skills/` (origen y licencia en `.claude/MARKETINGSKILLS-ORIGEN.md`). Leen primero `.agents/product-marketing.md` (pendiente de crear con datos reales). Sus plantillas nunca mandan sobre las reglas de la marca.
