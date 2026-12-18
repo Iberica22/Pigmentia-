@@ -11,7 +11,7 @@ El logo es solo una pieza. Para que la marca se reconozca en Instagram, en Etsy 
 | 5 | Elementos gráficos | Cinta ondulada (la del logo), estrellitas doradas en Navidad, borde de correo aéreo en Reyes y nido de papel. El papel floral y el lazo de lunares no son de la marca: Noemi no siempre los usa. | Por hacer. | Nada. |
 | 6 | Fotografía | Madera clara, lucecitas, luz cálida, el nombre en primer plano y sus manos trabajando. Fondo crema o madera. Nada de fondos fríos. | Reglas por escribir. | 10 o 15 fotos **en total** como las hace ahora: unas 4 de bolas, 4 de 3D, 3 de imprimibles y 2 o 3 del taller o de sus manos trabajando. |
 | 7 | Voz | Tierna y divertida. Hablar de tú, con frases cortas. Sin «gratis», sin sorteos y sin palabra clave vacía. | En DIRECTOR-CREATIVO.md. | Nada. |
-| 8 | Aplicaciones | Foto de perfil, iconos de destacadas, plantillas de post, carrusel e historia, banner e icono de Etsy, tarjeta de gracias, pegatina, etiqueta y firma láser en la trasera de la bola. | Por hacer. | Medidas de las tarjetas y etiquetas que usa ahora. En Etsy no se toca nada sin su visto bueno. |
+| 8 | Aplicaciones | Foto de perfil, iconos de destacadas, plantillas de post, carrusel e historia, banner e icono de Etsy, tarjeta de gracias, pegatina, etiqueta y firma láser en la trasera de la bola. | Hechos el 18/12: iconos de destacadas (`destacadas/`) y plantillas de Instagram (`plantillas/`). Falta el resto. | Medidas de las tarjetas y etiquetas que usa ahora. En Etsy no se toca nada sin su visto bueno. |
 | 9 | Manual de marca | Un PDF corto que reúne todo lo anterior, para usarlo ella y quien le ayude. | Al final. | Nada. |
 
 ## Orden recomendado
