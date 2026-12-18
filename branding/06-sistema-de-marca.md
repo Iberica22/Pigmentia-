@@ -4,7 +4,7 @@ El logo es solo una pieza. Para que la marca se reconozca en Instagram, en Etsy 
 
 | # | Pieza | Qué es | Estado | Qué necesito de Noemi |
 |---|---|---|---|---|
-| 1 | Logo | Versión con la sombra de Tila (principal), versión a color, foto de perfil, versión en blanco sobre fondo oscuro, margen alrededor, tamaño mínimo y usos prohibidos. | Aprobado; faltan el vector y las reglas. | Ya eligió: Tila sin nada. Graba con una xTool, así que el logo se le entrega en SVG para xTool Creative Space. |
+| 1 | Logo | Versión con la sombra de Tila (principal), versión a color, foto de perfil, versión en blanco sobre fondo oscuro, margen alrededor, tamaño mínimo y usos prohibidos. | Aprobado; faltan el vector y las reglas. | Ya eligió: Tila sin nada. Graba con una xTool. El SVG no hace falta por ahora (18/12). |
 | 2 | Paleta | 7 colores, cada uno con su función y su proporción: crema 45 %, madera 20 %, chocolate 15 %, burdeos 10 %, dorado 4 %, azul 4 % y rosa 2 %. | Aprobada el 17/12. El uso de cada color está en `07-colores-y-letras-en-uso.png`. | Nada. |
 | 3 | Letra | Shantell Sans (A) para los titulares y Playpen Sans (C) para el texto. Figtree queda descartada. | Aprobada el 17/12: le gustaban la A y la C, así que van las dos, cada una con su función. | Nada: los posts se hacen aquí con Claude. |
 | 4 | Tila | Hoja de poses y reglas para dibujarla: saludando, asomándose, en el nido, con un sobre de Reyes, durmiendo, con la bola. Nunca cambia de colores ni de forma. | Hoja inicial aprobada. | Nada de momento. |
@@ -16,7 +16,7 @@ El logo es solo una pieza. Para que la marca se reconozca en Instagram, en Etsy 
 
 ## Orden recomendado
 1. Decisiones rápidas de Noemi: hechas el 17/12 (Tila sin nada, letras A + C, paleta aprobada, láser xTool).
-2. Pasar el logo a vector y hacer la prueba del láser a 2 cm.
+2. Vector del logo: aparcado, Noemi dice que no hace falta por ahora.
 3. Iconos de las historias destacadas y plantillas de Instagram.
 4. Elementos gráficos y reglas de fotografía, con sus fotos.
 5. Etsy (con su visto bueno), papelería y manual.
