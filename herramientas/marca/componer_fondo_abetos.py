@@ -1,0 +1,8 @@
+exec(open('comp.py').read().split("a=comp(")[0])
+a=comp('4-mesa-abetos.png','arbol-rojo.png',700,1110,'post-4-abetos-rojo.jpg',1.02)
+b=comp('4-mesa-abetos.png','arbol-beige.png',700,1110,'post-4-abetos-beige.jpg',1.02)
+c=comp('5-mesa-bosque.png','arbol-rojo.png',640,1175,'post-5-bosque-rojo.jpg',1.02)
+d=comp('5-mesa-bosque.png','arbol-beige.png',640,1175,'post-5-bosque-beige.jpg',1.02)
+s=Image.new('RGB',(4*405+30,515),(255,255,255))
+for i,im in enumerate([a,b,c,d]): s.paste(im.convert('RGB').resize((400,500)),(5+i*410,5))
+s.save('/tmp/claude-0/s/987211542843/scratchpad/brand/comp2.jpg')
